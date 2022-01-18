@@ -1,1 +1,1 @@
-Database:[Schema](https://github.com/kvh8899/breaddit/blob/main/Docs/Screen%20Shot%202022-01-18%20at%202.57.02%20PM.png)
+Database [Schema](https://github.com/kvh8899/breaddit/blob/main/Docs/Screen%20Shot%202022-01-18%20at%202.57.02%20PM.png)
