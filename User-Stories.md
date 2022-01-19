@@ -4,7 +4,7 @@
  - after successfully filling out the form the user is redirected back to the home page
 
 ## Login
-- /login page
+ **/login page**
  - when a user visits the home page and they are not logged in, there will be a login button at the top right.
  - clicking the login button brings up a login form.
  - Upon giving the correct credentials, the user is redirected to the home page where they can see their profile at the top right instead
@@ -12,7 +12,7 @@ of the login and signup buttons
 
 
 ## Pages
-- as a logged in user I will be able to:
+ **as a logged in user I will be able to:**
  - create pages for different games
  - edit the pages description and other details
  - delete the page and its content
