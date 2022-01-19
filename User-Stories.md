@@ -16,11 +16,11 @@ of the login and signup buttons
  - create pages for different games
  - edit the pages description and other details
  - delete the page and its content
-- as a not logged in user I will be able to:
+**as a not logged in user I will be able to:**
  - view listed pages and search for them
 
 ## Posts
-- as a logged in user I will be able to:
+ **as a logged in user I will be able to:**
  - create posts on pages
  - edit the posts content
  - delete the post
@@ -29,23 +29,23 @@ of the login and signup buttons
  - view posts content
 
 ## Comments
-- as a logged in user I will be able to:
+ **as a logged in user I will be able to:**
  - comment on specific posts
  - delete my comment if I want it removed
  - edit my comment if there is something to be changed
-- as a not logged in user I will be able to:
+ **as a not logged in user I will be able to:**
  - view comments on others posts
 
 ## Likes
-- as a logged in user I will be able to:
+**as a logged in user I will be able to:**
  - like posts that I think are great
  - unlike posts that I don't like anymore
-- as a not logged in user I will be able to:
+**as a not logged in user I will be able to:**
  - view the amount of likes that a post has
 
 ## Post Follows
-- as a logged in user I will be able to:
+**as a logged in user I will be able to:**
  - follow a page I want to see more posts of
  - unfollow a page that I don't want to see anymore
-- as an unlogged in user I will be able to:
+**as an unlogged in user I will be able to:**
  - see how many followers a page has
