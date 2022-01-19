@@ -1,5 +1,5 @@
 ## Signup
-- /signup page
+ **/signup page**
  - when a user first visits the page, there will be a signup button at the top right if not logged in. The user is then redirected to the signup page.
  - after successfully filling out the form the user is redirected back to the home page
 
